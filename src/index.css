@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --obsidian: #040404;
+    --burgundy: #2A0508;
+    --gold: #D4AF37;
+    --flame: #FF6B35;
+  }
+
+  body {
+    background-color: #040404;
+    color: #E2D9C8;
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+  }
+}
+
+.font-cinzel {
+  font-family: 'Cinzel', serif;
+}
+
+.font-cinzel-dec {
+  font-family: 'Cinzel Decorative', cursive;
+}
+
+.font-cormorant {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Prometheus Radiance Background */
+.bg-prometheus-radial {
+  background: radial-gradient(circle at 50% 18%, #2A0508 0%, #150204 40%, #040404 100%);
+}
+
+.bg-burgundy-glow {
+  background: radial-gradient(ellipse at center, rgba(42, 5, 8, 0.8) 0%, rgba(4, 4, 4, 0.95) 75%);
+}
+
+/* Glowing Gold Separator */
+.gold-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, rgba(212, 175, 55, 0.1) 15%, rgba(212, 175, 55, 0.8) 50%, rgba(212, 175, 55, 0.1) 85%, transparent 100%);
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.35);
+}
+
+.flame-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, rgba(255, 107, 53, 0.1) 20%, rgba(255, 107, 53, 0.9) 50%, rgba(212, 175, 55, 0.6) 70%, transparent 100%);
+  box-shadow: 0 0 12px rgba(255, 107, 53, 0.5);
+}
+
+/* Card Framing */
+.monolith-card {
+  background: linear-gradient(145deg, rgba(20, 4, 7, 0.7) 0%, rgba(6, 6, 6, 0.9) 100%);
+  border: 1px solid rgba(212, 175, 55, 0.18);
+  box-shadow: 0 4px 24px -2px rgba(0, 0, 0, 0.7), 0 0 1px 1px rgba(212, 175, 55, 0.1) inset;
+}
+
+.monolith-card:hover {
+  border-color: rgba(212, 175, 55, 0.35);
+  box-shadow: 0 6px 30px -2px rgba(0, 0, 0, 0.85), 0 0 16px rgba(212, 175, 55, 0.15);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #060203;
+}
+::-webkit-scrollbar-thumb {
+  background: #3A1014;
+  border-radius: 3px;
+  border: 1px solid rgba(212, 175, 55, 0.2);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D4AF37;
+}
+
+/* Pulse animation */
+@keyframes flame-pulse {
+  0%, 100% {
+    opacity: 0.8;
+    filter: drop-shadow(0 0 8px rgba(255, 107, 53, 0.6));
+  }
+  50% {
+    opacity: 1;
+    filter: drop-shadow(0 0 18px rgba(255, 107, 53, 0.9)) drop-shadow(0 0 25px rgba(212, 175, 55, 0.7));
+  }
+}
+
+.animate-flame-pulse {
+  animation: flame-pulse 3.5s infinite ease-in-out;
+}
+
+@keyframes ember-flicker {
+  0%, 100% { opacity: 0.9; }
+  25% { opacity: 0.6; }
+  50% { opacity: 1; }
+  75% { opacity: 0.7; }
+}
+
+.animate-flicker {
+  animation: ember-flicker 2s infinite ease-in-out;
+}
+

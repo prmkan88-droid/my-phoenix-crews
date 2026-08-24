@@ -1,0 +1,6 @@
+{
+  "name": "PRM-Orchestrator",
+  "description": "Интерфейс Управления Агентами и Отрядами Проекта Прометей Infinity с кинематографической атмосферой и мульти-модельным роутером",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
